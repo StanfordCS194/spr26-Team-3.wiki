@@ -15,9 +15,9 @@ The goal is to make human risk as measurable. Most phishing simulations stop at 
 Member | Photo | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
 Matthew Kim | <img width="400" height="199" alt="headshot" src="https://github.com/user-attachments/assets/fbc27c24-8eb2-403f-be22-d6f4e275e728" /> | Backend/Architecture | - | - | -
-Adarsh Ambati | <img width="149" height="199" alt="adarsh (1)" src="https://github.com/user-attachments/assets/4e415267-1160-406a-9811-2fa928c954e7" /> | ML/AI, Cybersecurity, Full-Stack SWE | ENTJ | Building scalable production infrastructure and bridging ML research with deployed systems | Can prioritize speed over thoroughness; tendency to take on too much at once
-Aditya Iyengar | <img width="149" height="199" alt="headshot" src="https://github.com/user-attachments/assets/6831c902-715a-40a5-a843-30e1e56afcb3" /> | Product/Growth | Scrapbooking, origami, food | I would like to learn more about enterprise sales motions and compelling pitches | Can tend to drown out other voices
-Kevin Wang | <img width="150" height="180" alt="Headshot" src="https://github.com/user-attachments/assets/a3a394f3-01c1-4cf1-b410-bd8cbb031ee4" /> | Frontend/Design | - | - | -
+Adarsh Ambati | <img width="400" height="199" alt="adarsh (1)" src="https://github.com/user-attachments/assets/4e415267-1160-406a-9811-2fa928c954e7" /> | ML/AI, Cybersecurity, Full-Stack SWE | ENTJ | Building scalable production infrastructure and bridging ML research with deployed systems | Can prioritize speed over thoroughness; tendency to take on too much at once
+Aditya Iyengar | <img width="400" height="199" alt="headshot" src="https://github.com/user-attachments/assets/6831c902-715a-40a5-a843-30e1e56afcb3" /> | Product/Growth | Scrapbooking, origami, food | I would like to learn more about enterprise sales motions and compelling pitches | Can tend to drown out other voices
+Kevin Wang | <img width="400" height="180" alt="Headshot" src="https://github.com/user-attachments/assets/a3a394f3-01c1-4cf1-b410-bd8cbb031ee4" /> | Frontend/Design | - | - | -
 
 # Communication
 {tmattkim, adarsh1, avi04, krwang11}@stanford.edu
