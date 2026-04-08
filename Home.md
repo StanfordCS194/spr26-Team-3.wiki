@@ -15,7 +15,7 @@ Member | Photo | Skills | Personal Traits | Desired Growth | Weaknesses
 Matthew Kim | <img width="149" height="199" alt="headshot" src="https://github.com/user-attachments/assets/fbc27c24-8eb2-403f-be22-d6f4e275e728" /> | - | - | - | -
 Adarsh Ambati | - | - | - | - | -
 Aditya Iyengar | - | - | - | - | -
-Kevin Wang | - | - | - | - | -
+Kevin Wang | <img width="150" height="180" alt="Headshot" src="https://github.com/user-attachments/assets/a3a394f3-01c1-4cf1-b410-bd8cbb031ee4" /> | - | - | - | -
 
 # Communication
 {tmattkim, adarsh1, avi04, krwang11}@stanford.edu
