@@ -12,7 +12,7 @@ Insert project details here
 
 Member | Photo | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
-Matthew Kim | - | - | - | - | -
+Matthew Kim | <img width="299" height="399" alt="headshot" src="https://github.com/user-attachments/assets/fbc27c24-8eb2-403f-be22-d6f4e275e728" /> | - | - | - | -
 Adarsh Ambati | - | - | - | - | -
 Aditya Iyengar | - | - | - | - | -
 Kevin Wang | - | - | - | - | -
