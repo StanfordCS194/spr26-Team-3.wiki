@@ -1,0 +1,2 @@
+* Home
+  * [Brainstorming](https://github.com/StanfordCS194/spr26-Team-3/wiki/Brainstorming)
