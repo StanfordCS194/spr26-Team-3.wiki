@@ -3,7 +3,7 @@
 <img width="300" height="150" alt="ringfence logo" src="https://github.com/user-attachments/assets/333a4373-42ab-4769-8497-5df745abbadb" />
 
 Music:
-https://pixabay.com/music/electronic-hacker-alarm-124960/
+[Hacker Alarm](https://pixabay.com/music/electronic-hacker-alarm-124960/)
 
 # Synopsis
 
@@ -14,7 +14,7 @@ The goal is to make human risk as measurable. Most phishing simulations stop at 
 # Meet the Team
 
 Member | Skills | Personal Traits and Interests | Desired Growth | Weaknesses
---- | --- | --- | --- | ---
+:---: | --- | --- | --- | ---
 **Matthew Kim** <img width="200" alt="headshot" src="https://github.com/user-attachments/assets/fbc27c24-8eb2-403f-be22-d6f4e275e728" />  | ML/AI, Backend/Architecture, Full-Stack SWE, Benchmarking and Evaluation Frameworks, Hardware Prototyping | INTJ, Fossil Collecting, Origami, Cubing, Golfing, Hiking, Traveling | Deeper ML engineering at scale, Designing novel AI architectures and systems, Translating research to application for users | Can spend extended periods of time brainstorming and ideating before execution; Sometimes can focus on breadth over depth
 **Adarsh Ambati** <img width="200" alt="adarsh (1)" src="https://github.com/user-attachments/assets/4e415267-1160-406a-9811-2fa928c954e7" /> | ML/AI, Cybersecurity, Full-Stack SWE | ENTJ | Building scalable production infrastructure and bridging ML research with deployed systems | Can prioritize speed over thoroughness; tendency to take on too much at once
 **Aditya Iyengar** <img width="200" alt="headshot" src="https://github.com/user-attachments/assets/6831c902-715a-40a5-a843-30e1e56afcb3" /> | Product/Growth | Scrapbooking, origami, food | I would like to learn more about enterprise sales motions and compelling pitches | Can tend to drown out other voices
