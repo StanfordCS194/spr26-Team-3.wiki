@@ -1,5 +1,5 @@
 * [Home](https://github.com/StanfordCS194/spr26-Team-3/wiki)
   * [Brainstorming](https://github.com/StanfordCS194/spr26-Team-3/wiki/Brainstorming)
   * [Roles](https://github.com/StanfordCS194/spr26-Team-3/wiki/Roles-and-Responsibilities)
-  * [New World](
+  * [New World](https://github.com/StanfordCS194/spr26-Team-3/wiki/Hello-World)
 
