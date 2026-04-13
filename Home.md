@@ -5,6 +5,9 @@
 Music:
 [Hacker Alarm](https://pixabay.com/music/electronic-hacker-alarm-124960/)
 
+PRD:
+[Click here!](https://docs.google.com/document/d/11b7zm7RqeWy7Yu7pLejpZQQaqrKD-H7SoQWUs4P3Zi8/edit?usp=sharing)
+
 # Synopsis
 
 Ringfence lets security teams test their employees against real-world vishing (voice phishing) attacks before actual attackers do. Using AI-generated voices and dynamic conversation flows, the platform autonomously calls employees and attempts to socially engineer them into revealing sensitive information. Every call is logged, scored, and surfaced in a dashboard so security teams can see exactly who is vulnerable and why.
