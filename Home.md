@@ -7,6 +7,7 @@ Music:
 
 PRD:
 [Version 1: 04-13-2026](https://docs.google.com/document/d/11b7zm7RqeWy7Yu7pLejpZQQaqrKD-H7SoQWUs4P3Zi8/edit?usp=sharing)
+[PRD Idea2:](https://docs.google.com/document/d/14IvI1o4HwJziEtSvTS55uTlLqtzmJImp/edit?usp=sharing&ouid=107252810306988244974&rtpof=true&sd=true)
 
 # Synopsis
 
