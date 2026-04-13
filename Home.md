@@ -6,7 +6,7 @@ Music:
 [Hacker Alarm](https://pixabay.com/music/electronic-hacker-alarm-124960/)
 
 PRD:
-[Click here!](https://docs.google.com/document/d/11b7zm7RqeWy7Yu7pLejpZQQaqrKD-H7SoQWUs4P3Zi8/edit?usp=sharing)
+[Version 1: 04-13-2026](https://docs.google.com/document/d/11b7zm7RqeWy7Yu7pLejpZQQaqrKD-H7SoQWUs4P3Zi8/edit?usp=sharing)
 
 # Synopsis
 
