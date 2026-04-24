@@ -1,4 +1,4 @@
-# Customer Discovery Summary
+# Customer Discovery: A Synopsis
 
 **Team:** WorldScan — training data platform for robot foundation models
 **Date:** April 2026
