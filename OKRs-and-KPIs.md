@@ -12,8 +12,7 @@
 | KR2: Successfully process $\geq 3$ scans end-to-end through the pipeline with no manual cleanup. | 0.3 — TBD; depends on KR1 stabilizing |
 | KR3: Demonstrate one robot policy (scripted or RL) executing one task in a WorldScan-generated environment. | 0 — Not Started |
 | **O2: Validate that robotics researchers see real value in this kind of data.** | 0.5 — On track; customer discovery underway |
-| KR1: Conduct $\geq 8$ customer discovery interviews with robotics researchers or sim-to-real practitioners. | 0.5 — On track; initial interviews completed, pipeline of contacts built |
-| KR2: Get $\geq 1$ external researcher to load and try a WorldScan-generated environment. | 0.3 — TBD; pending KR1 readiness |
+=| KR2: Get $\geq 1$ external researcher to load and try a WorldScan-generated environment. | 0.3 — TBD; pending KR1 readiness |
 
 ## Key Performance Indicators (KPIs)
 
