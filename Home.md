@@ -9,7 +9,7 @@ PRD:
 [Version 4.13.2026](https://docs.google.com/document/d/14IvI1o4HwJziEtSvTS55uTlLqtzmJImp/edit?usp=sharing&ouid=107252810306988244974&rtpof=true&sd=true)
 
 User Testing Plan:
-Demo Day 2(https://docs.google.com/document/d/1RE59u52Zlm9ukrhbe5JBUeQngEIlZHzd3Ggbqiq8-SI/edit?usp=sharing)
+[Demo Day 2](https://docs.google.com/document/d/1RE59u52Zlm9ukrhbe5JBUeQngEIlZHzd3Ggbqiq8-SI/edit?usp=sharing)
 
 # Synopsis
 
