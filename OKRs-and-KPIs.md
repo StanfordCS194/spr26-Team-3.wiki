@@ -20,4 +20,7 @@
 | **Pipeline success rate** | % of submitted scans that convert to a loadable environment without manual intervention. | **~72%** (13 / 18 scans). Most failures trace to fast or low-texture captures; flagged automatically by the validation report. |
 | **Pipeline conversion time** | Wall-clock time from scan upload to loadable environment. | **p50 ≈ 6 min** (reconstruction + validation + convex decomposition + MJCF export, run as tracked Inngest jobs). Not yet optimized — measuring only. |
 | **# of environments generated** | Cumulative count of environments successfully produced. | **41 cumulative builds** across 13 distinct rooms (includes parameter re-runs of the same capture). |
-| **# of customer discovery conversations** | Distinct researchers or practitione
+| **# of customer discovery conversations** | Distinct researchers or practitioners we've had a substantive conversation with. | **9 conversations** (robot-learning PhDs + sim/RL practitioners). Recurring ask: more diverse room layouts and per-object segmentation (Tier 2). |
+
+## Score Key
+$0$ — Not Started · $0.3$ — To Be Determined · $0.5$ — On Track · $0.7$ — Delivered · $1.0$ — Beyond Expectations
