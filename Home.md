@@ -11,6 +11,9 @@ PRD:
 User Testing Plan:
 [Demo Day 2](https://docs.google.com/document/d/1RE59u52Zlm9ukrhbe5JBUeQngEIlZHzd3Ggbqiq8-SI/edit?usp=sharing)
 
+Demo Video:
+[Link Here](https://youtu.be/YSz9L0uq50E)
+
 # Synopsis
 
 The next generation of robots will be trained the same way the current generation of language models are trained: on massive, diverse, high-quality data. For language models, that data is text from the internet plus expert reasoning captured by companies like AfterQuery. For robots, the equivalent data is physics-accurate simulation environments of real-world spaces. That data doesn't exist at scale today. We're building it.
